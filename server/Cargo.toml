@@ -1,0 +1,82 @@
+[package]
+name = "aegis-server"
+version. workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "aegis-server"
+path = "src/main.rs"
+
+[dependencies]
+# Workspace dependencies
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+axum = { workspace = true }
+tower = { workspace = true }
+tower-http = { workspace = true }
+hyper = { workspace = true }
+
+# Cryptography
+sodiumoxide = { workspace = true }
+blake3 = { workspace = true }
+blake2 = { workspace = true }
+chacha20poly1305 = { workspace = true }
+rand = { workspace = true }
+zeroize = { workspace = true }
+
+# Tor
+arti-client = { workspace = true }
+tor-rtcompat = { workspace = true }
+
+# Serialization
+serde = { workspace = true }
+serde_json = { workspace = true }
+bincode = { workspace = true }
+postcard = { workspace = true }
+
+# Database
+redb = { workspace = true }
+
+# Error handling
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+
+# Logging
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+# CLI
+clap = { workspace = true }
+
+# Utilities
+bytes = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+base64 = { workspace = true }
+
+# Config
+toml = "0.8"
+config = "0.13"
+
+# Rate limiting
+governor = "0.6"
+dashmap = "5.5"
+
+# Shared library
+aegis-shared = { path = "../shared" }
+
+[dev-dependencies]
+tempfile = "3.8"
+mockall = "0.12"
+proptest = "1.4"
+criterion = "0.5"
+
+[features]
+default = []
+metrics = ["prometheus"]
+
+[dependencies. prometheus]
+version = "0.13"
+optional = true

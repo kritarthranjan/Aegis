@@ -1,0 +1,45 @@
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data
+data/
+logs/
+*.db
+*.db-shm
+*.db-wal
+*.key
+*.onion
+
+# Tor
+hidden_service/
+tor_state/
+
+# Config (if contains secrets)
+*.secret.toml
+.env.local
+
+.dist/
+build/
+*.exe
+*.dmg
+*.app
+*.deb
+*.rpm
+
+# ML models
+models/*.onnx
+*.pt
+
+# Test artifacts
+coverage/
+*.profraw

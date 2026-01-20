@@ -1,0 +1,51 @@
+[package]
+name = "aegis-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "aegis"
+path = "src/main. rs"
+
+[dependencies]
+# Workspace dependencies
+tokio = { workspace = true }
+
+# Cryptography
+sodiumoxide = { workspace = true }
+ed25519-dalek = { workspace = true }
+base64 = { workspace = true }
+hex = { workspace = true }
+
+# Serialization
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+# Error handling
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+
+# CLI
+clap = { workspace = true }
+dialoguer = "0.11"
+indicatif = "0.17"
+console = "0.15"
+colored = "2.1"
+
+# Utilities
+chrono = { workspace = true }
+dirs = "5.0"
+toml = "0.8"
+
+# QR codes (for invitation sharing)
+qrcode = "0.13"
+
+# Shared library
+aegis-shared = { path = "../shared" }
+aegis-client = { path = "../client" }
+
+[dev-dependencies]
+assert_cmd = "2.0"
+predicates = "3.0"
