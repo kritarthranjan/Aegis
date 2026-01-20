@@ -139,7 +139,7 @@ cargo fmt-all
 ## Authors
 
 - **Kritarth Ranjan** - [@Kritarth123-prince](https://github.com/Kritarth123-prince)
-- **Manish Nailwan**
+- **Manish Nailwan** - [@Manish-Nailwal](https://github.com/Manish-Nailwal)
 
 ## License
 
