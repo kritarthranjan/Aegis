@@ -49,7 +49,7 @@ Aegis is a secure, metadata-resistant messaging system designed for closed, invi
 
 ```bash
 # Clone repository
-git clone https://github.com/Kritarth123-prince/Aegis.git
+git clone https://github.com/kritarthranjan/Aegis.git
 cd Aegis
 
 # Build all components
@@ -138,7 +138,7 @@ cargo fmt-all
 
 ## Authors
 
-- **Kritarth Ranjan** - [@Kritarth123-prince](https://github.com/Kritarth123-prince)
+- **Kritarth Ranjan** - [@kritarthranjan](https://github.com/kritarthranjan)
 - **Manish Nailwan** - [@Manish-Nailwal](https://github.com/Manish-Nailwal)
 
 ## License

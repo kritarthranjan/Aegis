@@ -7,7 +7,7 @@ version = "0.1.0"
 edition = "2021"
 license = "MIT OR Apache-2.0"
 authors = ["Kritarth Ranjan", "Manish Nailwan"]
-repository = "https://github.com/Kritarth123-prince/Aegis. git"
+repository = "https://github.com/kritarthranjan/Aegis. git"
 
 [workspace.dependencies]
 # Async runtime
